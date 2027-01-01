@@ -11,18 +11,23 @@ import { profileName, reviewUrl } from './lib/letterboxd.mjs'
 import { setToday, today, weekCount, yearOf } from './lib/time.mjs'
 import { readTable } from './lib/import.mjs'
 import { fillDemo, DEMO_DAY } from './lib/demo.mjs'
+import { firstCode, backup } from './lib/hosting.mjs'
 
 const ROOT = dirname(fileURLToPath(import.meta.url))
 const DEMO = process.argv.includes('--demo')
-const DATA = process.env.WTW_DATA || join(ROOT, '..', 'data')
+// Ohne --local, --open oder --demo gelten die sicheren Regeln für das Netz, egal über welche Datei die Seite startet.
+// Der Datenordner liegt dann neben dem App-Ordner, weil Plesk den App-Ordner beim Vorbereiten leert.
+const HOSTED = !['--local', '--open', '--demo'].some(x => process.argv.includes(x))
+const DATA = process.env.WTW_DATA || join(ROOT, '..', HOSTED ? 'wtw-data' : 'data')
 const PORT = +(process.env.PORT || (DEMO ? 2028 : 2027)), HOST = process.env.HOST || '127.0.0.1'
-const SECURE = process.env.WTW_HTTPS === '1'
+const SECURE = process.env.WTW_HTTPS ? process.env.WTW_HTTPS === '1' : HOSTED
 // Im Netz bleibt die Seite geschlossen, bis unter Verwaltung ein Impressum steht.
-const HOSTED = process.env.WTW_HOSTED === '1', closed = () => HOSTED && !db.setting('imprint')
+const closed = () => HOSTED && !db.setting('imprint')
 if (DEMO) setToday(process.env.WTW_TODAY || DEMO_DAY)
 else if (process.env.WTW_TODAY) setToday(process.env.WTW_TODAY)
 db.open(join(DATA, DEMO ? 'demo.db' : 'wtw.db'))
 if (DEMO) fillDemo()
+if (HOSTED) { firstCode(DATA); backup(DATA); setInterval(backup, 36e5, DATA).unref() }
 const TYPES = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' }
 const HEAD = { 'content-security-policy': "default-src 'self'; img-src 'self' data:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'", 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' }
 
