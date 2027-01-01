@@ -18,4 +18,4 @@ Der Ordner `httpdocs` muss bestehen bleiben, denn Netcup gibt ihn als Dokumentst
 
 Ohne eingetragenes Impressum ist die Seite im Netz nur nach Anmeldung sichtbar.
 
-Was auf `main` landet, geht online, sobald Plesk den Stand holt.
+Was auf `main` landet, holt Plesk über einen Webhook und stellt es sofort online. Deshalb gehört nur Getestetes dorthin.
