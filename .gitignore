@@ -1,0 +1,15 @@
+# Nutzerdaten, Schlüssel und Einladungscode gehören nie ins Repository
+data/
+wtw-data/
+*.db
+*.db-shm
+*.db-wal
+tmdb-schluessel.txt
+einladungscode.txt
+.env*
+
+# Vom Webhosting angelegt
+/httpdocs/
+/tmp/
+/logs/
+node_modules/

@@ -1,0 +1,221 @@
+# M|Monat|Thema DE|Thema EN   W|Woche|Thema DE|Thema EN   dann je Film: Titel DE|Titel EN|Jahr|Ein Satz
+M|1|Japanuary|Japanuary
+W|1|Anime ohne Serie|Standalone anime
+Tokyo Godfathers|Tokyo Godfathers|2003|Drei Obdachlose finden an Weihnachten ein Baby
+Your Name|Your Name.|2016|Zwei Teenager tauschen immer wieder die Körper
+Chihiros Reise ins Zauberland|Spirited Away|2001|Ein Mädchen landet im Badehaus der Geister
+W|2|Samurai|Samurai
+13 Assassins|13 Assassins|2010|Himmelfahrtskommando gegen einen Tyrannen, blutig
+The Twilight Samurai|The Twilight Samurai|2002|Ein armer Samurai will nur für seine Töchter da sein
+Yojimbo|Yojimbo|1961|Ein Fremder spielt zwei Banden gegeneinander aus
+W|3|Alltag und Familie|Everyday life and family
+Shoplifters|Shoplifters|2018|Eine arme Familie nimmt ein fremdes Kind auf
+Perfect Days|Perfect Days|2023|Das stille Glück eines Toilettenreinigers in Tokio
+Still Walking|Still Walking|2008|Ein Familientreffen und alles Unausgesprochene
+W|4|Kult und Wahnsinn|Cult and madness
+One Cut of the Dead|One Cut of the Dead|2017|Zombiedreh läuft schief, vorher nichts nachlesen
+Tampopo|Tampopo|1985|Die Suche nach der perfekten Nudelsuppe
+Hausu|House|1977|Sieben Schülerinnen gegen ein irres Spukhaus
+M|2|Wohlfühlkino|Feel-good cinema
+W|5|Liebe geht durch den Magen|The way to the heart
+Lunchbox|The Lunchbox|2013|Eine falsch gelieferte Mahlzeit stiftet eine Brieffreundschaft
+Big Night|Big Night|1996|Zwei Brüder setzen alles auf ein Festessen
+Kiss the Cook|Chef|2014|Ein Sternekoch fängt mit einem Foodtruck neu an
+W|6|Ungewöhnliche Freundschaften|Unlikely friendships
+The Peanut Butter Falcon|The Peanut Butter Falcon|2019|Zwei Ausreißer auf dem Weg zur Wrestlingschule
+Paddington 2|Paddington 2|2017|Der höflichste Bär Londons landet im Gefängnis
+Ziemlich beste Freunde|The Intouchables|2011|Ein reicher Pariser und sein unpassender Pfleger
+W|7|Schräge Familien|Odd families
+Wo die wilden Menschen jagen|Hunt for the Wilderpeople|2016|Pflegekind und Griesgram auf der Flucht im Busch
+Little Miss Sunshine|Little Miss Sunshine|2006|Im gelben Bus zum Kinder-Schönheitswettbewerb
+Captain Fantastic|Captain Fantastic|2016|Ein Vater zieht sechs Kinder im Wald groß
+W|8|Das kleine Glück|Small joys
+Paterson|Paterson|2016|Ein Busfahrer schreibt Gedichte
+Alles eine Frage der Zeit|About Time|2013|Ein Zeitreisender sucht die Liebe
+Das erstaunliche Leben des Walter Mitty|The Secret Life of Walter Mitty|2013|Ein Tagträumer bricht endlich ins echte Abenteuer auf
+M|3|Ein Raum, ein Film|One room, one film
+W|9|Gespräche, die kippen|Conversations that turn
+Perfect Strangers|Perfect Strangers|2016|Freunde legen beim Essen alle Handys offen auf den Tisch
+Die zwölf Geschworenen|12 Angry Men|1957|Einer zweifelt, elf wollen heim
+The Man from Earth|The Man from Earth|2007|Ein Professor behauptet, 14.000 Jahre alt zu sein
+W|10|Kein Ausweg|No way out
+10 Cloverfield Lane|10 Cloverfield Lane|2016|Retter oder Entführer? Drei Leute in einem Bunker
+Buried|Buried|2010|Ein Mann, ein Sarg, ein Handy
+Cube|Cube|1997|Fremde erwachen in einem tödlichen Würfel
+W|11|Nur Stimmen und Bildschirme|Only voices and screens
+The Guilty|The Guilty|2018|Ein Notruf, der alles verändert
+Searching|Searching|2018|Ein Vater sucht seine Tochter am Computer
+No Turning Back|Locke|2013|Tom Hardy, ein Auto, viele Telefonate
+W|12|Ein Haus voller Geheimnisse|A house full of secrets
+Bad Times at the El Royale|Bad Times at the El Royale|2018|Sieben Fremde in einem Hotel auf der Staatsgrenze
+Das Fenster zum Hof|Rear Window|1954|Ein Fotograf beobachtet die Nachbarn
+Panic Room|Panic Room|2002|Mutter und Tochter sitzen im Schutzraum fest
+M|4|Zeitreise|Time travel
+W|13|Die 70er|The 70s
+Harold und Maude|Harold and Maude|1971|Ein Todessüchtiger trifft eine lebenslustige Alte
+Der Clou|The Sting|1973|Zwei Trickbetrüger planen den großen Coup
+Network|Network|1976|Ein Nachrichtensprecher rastet live aus
+W|14|Die 80er|The 80s
+Die Zeit nach Mitternacht|After Hours|1985|Ein Mann will in New York nur noch nach Hause
+Die Braut des Prinzen|The Princess Bride|1987|Märchen, Fechtduelle und viel Witz
+Paris, Texas|Paris, Texas|1984|Ein Verschollener kehrt zurück
+W|15|Die 90er|The 90s
+Chungking Express|Chungking Express|1994|Zwei Polizisten mit Liebeskummer in Hongkong
+Lola rennt|Run Lola Run|1998|20 Minuten für 100.000 Mark
+Die Truman Show|The Truman Show|1998|Ein Leben als Fernsehserie
+W|16|Die 2000er|The 2000s
+City of God|City of God|2002|Aufwachsen zwischen Gangs in Rio, hart
+Vergiss mein nicht!|Eternal Sunshine of the Spotless Mind|2004|Ein Paar lässt die Erinnerung aneinander löschen
+Memento|Memento|2000|Rätsel eines Mannes ohne Kurzzeitgedächtnis
+W|17|Die 2010er|The 2010s
+Die Jagd|The Hunt|2012|Ein Verdacht zerstört das Leben eines Erziehers
+Wild Tales|Wild Tales|2014|Sechs Geschichten über Menschen, die ausrasten
+Parasite|Parasite|2019|Eine arme Familie schleicht sich bei einer reichen ein
+M|5|Musik und Musicals|Music and musicals
+W|18|Musicals|Musicals
+Du sollst mein Glücksstern sein|Singin' in the Rain|1952|Hollywood lernt sprechen, singen und tanzen
+Der kleine Horrorladen|Little Shop of Horrors|1986|Eine singende Pflanze hat Hunger
+La La Land|La La Land|2016|Zwei Träumer in Los Angeles
+W|19|Wir gründen eine Band|Let's start a band
+Sing Street|Sing Street|2016|Eine Schülerband im Dublin der 80er
+Die Commitments|The Commitments|1991|Soul aus der Arbeitersiedlung
+Almost Famous|Almost Famous|2000|Ein 15-Jähriger schreibt für den Rolling Stone
+W|20|Musikerleben|Musicians' lives
+Amadeus|Amadeus|1984|Mozart aus Sicht seines größten Neiders
+Inside Llewyn Davis|Inside Llewyn Davis|2013|Ein Folksänger, eine Katze und viel Pech
+Walk the Line|Walk the Line|2005|Johnny Cash und June Carter
+W|21|Besessen von Musik|Obsessed with music
+Sound of Metal|Sound of Metal|2019|Ein Schlagzeuger verliert sein Gehör
+Whiplash|Whiplash|2014|Schüler gegen Lehrer am Schlagzeug
+Tár|TÁR|2022|Aufstieg und Fall einer Dirigentin
+M|6|Buchverfilmungen|From page to screen
+W|22|Stephen King ohne Monster|Stephen King without monsters
+Misery|Misery|1990|Ein Autor und sein größter Fan
+Stand by Me|Stand by Me|1986|Vier Jungs, ein Sommer, eine Leiche
+Dolores|Dolores Claiborne|1995|Eine Haushälterin unter Mordverdacht
+W|23|Weltliteratur|World literature
+David Copperfield|The Personal History of David Copperfield|2019|Dickens als schnelle, bunte Komödie
+Stolz und Vorurteil|Pride & Prejudice|2005|Elizabeth Bennet gegen Mr. Darcy
+Im Westen nichts Neues|All Quiet on the Western Front|2022|Ein junger Soldat im Ersten Weltkrieg, hart
+W|24|Thriller vom Papier|Thrillers from the page
+Der talentierte Mr. Ripley|The Talented Mr. Ripley|1999|Ein Hochstapler unter Italiens Sonne
+No Country for Old Men|No Country for Old Men|2007|Ein Geldkoffer und ein unheimlicher Killer
+Fight Club|Fight Club|1999|Die erste Regel kennt jeder
+W|25|Galt als unverfilmbar|Once called unfilmable
+Cloud Atlas|Cloud Atlas|2012|Sechs Geschichten über fünf Jahrhunderte
+Life of Pi|Life of Pi|2012|Ein Junge und ein Tiger im Rettungsboot
+Das Parfum|Perfume: The Story of a Murderer|2006|Ein Mörder auf der Suche nach dem perfekten Duft
+M|7|Sommerkino|Summer cinema
+W|26|Hitze in der Stadt|Heat in the city
+Do the Right Thing|Do the Right Thing|1989|Der heißeste Tag des Jahres in Brooklyn
+Hundstage|Dog Day Afternoon|1975|Ein Banküberfall läuft völlig aus dem Ruder
+Sexy Beast|Sexy Beast|2000|Ein Gangster will in Spanien nur in Ruhe braten
+W|27|Ferien und Erwachsenwerden|Holidays and growing up
+Ganz weit hinten|The Way Way Back|2013|Ein Außenseiter jobbt im Freizeitbad
+Tschick|Goodbye Berlin|2016|Zwei Jungs, ein geklauter Lada
+Moonrise Kingdom|Moonrise Kingdom|2012|Zwei Zwölfjährige brennen durch
+W|28|Sport|Sports
+I, Tonya|I, Tonya|2017|Eiskunstlauf, Skandal und schwarzer Humor
+Rush|Rush|2013|Niki Lauda gegen James Hunt
+Lagaan|Lagaan: Once Upon a Time in India|2001|Ein indisches Dorf spielt Cricket gegen die Briten
+W|29|Blockbuster|Blockbusters
+RRR|RRR|2022|Zwei Helden, ein Tiger und keinerlei Zurückhaltung
+Der weiße Hai|Jaws|1975|Der erste große Sommerblockbuster
+Mad Max: Fury Road|Mad Max: Fury Road|2015|Eine einzige Verfolgungsjagd
+W|30|Urlaub läuft schief|Holidays gone wrong
+Brügge sehen… und sterben?|In Bruges|2008|Zwei Killer müssen Touristen spielen
+Höhere Gewalt|Force Majeure|2014|Eine Lawine und ein sehr peinlicher Vater
+Triangle of Sadness|Triangle of Sadness|2022|Reiche auf einer Luxusjacht in Seenot
+M|8|Science-Fiction|Science fiction
+W|31|Weltraum|Space
+Moon|Moon|2009|Ein Mann allein auf dem Mond
+Sunshine|Sunshine|2007|Eine Crew soll die Sonne neu zünden
+Interstellar|Interstellar|2014|Ein Vater sucht eine neue Erde
+W|32|Künstliche Intelligenz|Artificial intelligence
+Ex Machina|Ex Machina|2014|Ein Test, bei dem unklar ist, wer wen prüft
+Her|Her|2013|Ein Mann verliebt sich in sein Betriebssystem
+Ghost in the Shell|Ghost in the Shell|1995|Eine Cyborg-Polizistin jagt einen Hacker
+W|33|Aliens|Aliens
+Attack the Block|Attack the Block|2011|Londoner Jugendgang gegen Außerirdische
+Arrival|Arrival|2016|Eine Linguistin soll mit Aliens sprechen
+District 9|District 9|2009|Gestrandete Aliens leben im Slum von Johannesburg
+W|34|Die Gesellschaft von morgen|The society of tomorrow
+Children of Men|Children of Men|2006|Die Menschheit bekommt keine Kinder mehr
+Gattaca|Gattaca|1997|Die Gene entscheiden über den Lebenslauf
+Blade Runner|Blade Runner|1982|Ein Polizist jagt künstliche Menschen
+M|9|Femtember|Femtember
+W|35|Thriller von Regisseurinnen|Thrillers directed by women
+Gefährliche Brandung|Point Break|1991|FBI-Agent unter surfenden Bankräubern
+A Beautiful Day|You Were Never Really Here|2017|Ein Söldner rettet entführte Mädchen, hart
+Promising Young Woman|Promising Young Woman|2020|Ein Rachefilm zum Thema sexuelle Gewalt
+W|36|Komödien von Regisseurinnen|Comedies directed by women
+Toni Erdmann|Toni Erdmann|2016|Ein Vater nervt seine Tochter mit falschen Zähnen
+Booksmart|Booksmart|2019|Zwei Streberinnen holen das Feiern nach
+Clueless|Clueless|1995|Jane Austens Emma in Beverly Hills
+W|37|Dramen von Regisseurinnen|Dramas directed by women
+Past Lives|Past Lives|2023|Eine Jugendliebe meldet sich nach Jahren wieder
+Aftersun|Aftersun|2022|Erinnerungen an einen Urlaub mit dem Vater
+Nomadland|Nomadland|2020|Ein Leben im Van quer durch die USA
+W|38|Historienfilme von Regisseurinnen|Period films directed by women
+First Cow|First Cow|2019|Zwei Freunde, gestohlene Milch und gutes Gebäck
+Das Piano|The Piano|1993|Eine stumme Frau und ihr Klavier in Neuseeland
+Marie Antoinette|Marie Antoinette|2006|Versailles mit Popmusik
+W|39|Aufbruch weltweit|Breaking free around the world
+Das Mädchen Wadjda|Wadjda|2012|Ein Mädchen in Riad will ein Fahrrad
+Whale Rider|Whale Rider|2002|Eine junge Maori kämpft um ihren Platz
+Mustang|Mustang|2015|Fünf Schwestern in der Türkei wollen frei sein
+M|10|Horrorctober light|Horrorctober light
+W|40|Horrorkomödien|Horror comedies
+5 Zimmer Küche Sarg|What We Do in the Shadows|2014|Vampir-WG mit Putzplan
+Tucker & Dale vs. Evil|Tucker & Dale vs. Evil|2010|Zwei nette Hinterwäldler werden für Killer gehalten
+Shaun of the Dead|Shaun of the Dead|2004|Zombies stören beim Kneipenbesuch
+W|41|Geisterhäuser|Haunted houses
+The Others|The Others|2001|Ein dunkles Haus und zwei lichtscheue Kinder
+Beetlejuice|Beetlejuice|1988|Ein totes Paar will die neuen Mieter loswerden
+Das Waisenhaus|The Orphanage|2007|Ein Kind verschwindet, der gruseligste der drei
+W|42|Monster|Monsters
+Tremors|Tremors|1990|Riesenwürmer unter einem Wüstenkaff
+Trollhunter|Trollhunter|2010|Studenten filmen Norwegens Trolljäger
+The Host|The Host|2006|Eine Familie gegen das Monster aus dem Han-Fluss
+W|43|80er-Grusel zu Halloween|80s chills for Halloween
+The Lost Boys|The Lost Boys|1987|Coole Vampire an der kalifornischen Küste
+Gremlins|Gremlins|1984|Drei Regeln, alle werden gebrochen
+Ghostbusters|Ghostbusters|1984|Geisterjagd als Geschäftsidee
+M|11|Whodunit|Whodunit
+W|44|Wer war's?|Who did it?
+Knives Out|Knives Out|2019|Ein toter Krimiautor und eine gierige Familie
+Tod auf dem Nil|Death on the Nile|1978|Hercule Poirot auf Kreuzfahrt
+Gosford Park|Gosford Park|2001|Mord zwischen Herrschaft und Personal
+W|45|Chaotische Ermittler|Chaotic detectives
+The Nice Guys|The Nice Guys|2016|Zwei Pfuscher suchen ein Mädchen im L.A. der 70er
+Kiss Kiss Bang Bang|Kiss Kiss Bang Bang|2005|Ein Dieb wird versehentlich Schauspieler und Detektiv
+The Big Lebowski|The Big Lebowski|1998|Der Dude will nur seinen Teppich zurück
+W|46|Gauner und Hochstapler|Crooks and con artists
+Nine Queens|Nine Queens|2000|Zwei Betrüger, gefälschte Briefmarken, ein Tag
+Tricks|Matchstick Men|2003|Ein neurotischer Trickbetrüger lernt seine Tochter kennen
+Catch Me If You Can|Catch Me If You Can|2002|Das FBI jagt einen jugendlichen Scheckfälscher
+W|47|Große Twists|Big twists
+Der unsichtbare Gast|The Invisible Guest|2016|Ein Mord im verschlossenen Hotelzimmer
+Prestige|The Prestige|2006|Zwei Zauberer treiben ihre Rivalität zu weit
+Gone Girl|Gone Girl|2014|Eine Frau verschwindet, der Mann wirkt verdächtig
+M|12|Jahresfinale|Year finale
+W|48|Nach einer wahren Geschichte|Based on a true story
+The Straight Story|The Straight Story|1999|Ein alter Mann fährt auf dem Rasenmäher zu seinem Bruder
+Spotlight|Spotlight|2015|Reporter decken Missbrauch in der Kirche auf
+Argo|Argo|2012|Ein erfundener Filmdreh soll Geiseln aus Teheran retten
+W|49|Rabenschwarzer Humor|Pitch-black humour
+Einer nach dem anderen|In Order of Disappearance|2014|Ein Schneepflugfahrer rächt seinen Sohn, blutig
+Fargo|Fargo|1996|Eine schwangere Polizistin und eine verpfuschte Entführung
+The Menu|The Menu|2022|Ein Sternemenü mit tödlichen Zutaten
+W|50|Immer aufgeschobene Meisterwerke|Masterpieces we kept putting off
+Einer flog über das Kuckucksnest|One Flew Over the Cuckoo's Nest|1975|Ein Rebell in der Psychiatrie
+Casablanca|Casablanca|1942|Liebe oder Pflicht in Ricks Café
+2001: Odyssee im Weltraum|2001: A Space Odyssey|1968|Vom Affen zum Bordcomputer HAL
+W|51|Weihnachten mal anders|Christmas with a twist
+The Holdovers|The Holdovers|2023|Drei Übriggebliebene feiern im leeren Internat
+Klaus|Klaus|2019|Ein fauler Postbote erfindet fast nebenbei Weihnachten
+Rare Exports|Rare Exports: A Christmas Tale|2010|In Finnland wird der echte Weihnachtsmann ausgegraben
+W|52|Abschied und Neuanfang|Farewells and new beginnings
+Cinema Paradiso|Cinema Paradiso|1988|Eine Liebeserklärung ans Kino
+Big Fish|Big Fish|2003|Ein Sohn sucht die Wahrheit hinter Vaters Geschichten
+Soul|Soul|2020|Ein Jazzpianist zwischen Leben und Jenseits

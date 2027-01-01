@@ -1,0 +1,19 @@
+# What to Watch Challenge
+
+Website zur Challenge unter https://whattowatchchallenge.de. Node.js ab 22.13, ohne weitere Pakete. Daten liegen in SQLite.
+
+## Lokal starten
+
+- `npm run demo`: Demo mit erfundenen Daten auf http://localhost:2028
+- `npm start`: leere Seite auf http://localhost:2027
+- `npm test`: Tests
+
+Lokale Daten landen im Ordner `data` neben dem Projektordner.
+
+## Im Webhosting
+
+Plesk startet `_passenger.cjs`. Konten, Stimmen, TMDB-Schlüssel, Poster und Sicherungen liegen in `wtw-data` neben dem Projektordner, also außerhalb dieses Repositorys.
+
+Ohne eingetragenes Impressum ist die Seite im Netz nur nach Anmeldung sichtbar.
+
+Was auf `main` landet, geht online, sobald Plesk den Stand holt.

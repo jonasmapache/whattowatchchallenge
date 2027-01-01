@@ -1,0 +1,13 @@
+{
+  "name": "whattowatchchallenge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "_passenger.cjs",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.mjs",
+    "demo": "node --disable-warning=ExperimentalWarning server.mjs --demo",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}

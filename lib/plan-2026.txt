@@ -1,0 +1,117 @@
+# Ein Film pro Woche, selbst gewählt: von Jonas' Letterboxd-Liste zur Challenge 2026.
+M|1|Asian Cinema Month|Asian Cinema Month
+W|1|Ein Film aus Japan|A film from Japan
+Kids Return|Kids Return|1996|
+W|2|Ein Film aus Südkorea|A film from South Korea
+Special Delivery|Special Delivery|2022|
+W|3|Ein Film aus China, Hongkong oder Taiwan|A film from China, Hong Kong or Taiwan
+Schiebende Hände|Pushing Hands|1991|
+W|4|Ein Film aus Südostasien|A film from Southeast Asia
+The Medium|The Medium|2021|
+W|5|Ein Film aus Südasien|A film from South Asia
+Dangal|Dangal|2016|
+M|2|Liebe ohne Grenzen|Love without borders
+W|6|Eine queere Liebesgeschichte|A queer love story
+A Single Man|A Single Man|2009|
+W|7|Eine tragische Liebesgeschichte|A tragic love story
+Das Schicksal ist ein mieser Verräter|The Fault in Our Stars|2014|
+W|8|Eine Liebesgeschichte im Krieg|A wartime love story
+Pearl Harbor|Pearl Harbor|2001|
+W|9|Eine interkulturelle Liebesgeschichte|An intercultural love story
+Fools Rush In – Herz über Kopf|Fools Rush In|1997|
+M|3|Die Kunst der Animation|The art of animation
+W|10|Ein Stop-Motion-Film|A stop-motion film
+Memoiren einer Schnecke|Memoir of a Snail|2024|
+W|11|Ein handgezeichneter 2D-Animationsfilm|A hand-drawn 2D animated film
+Prinzessin Mononoke|Princess Mononoke|1997|
+W|12|Ein französischer oder belgischer Animationsfilm|A French or Belgian animated film
+DuckTales: Der Film – Jäger der verlorenen Lampe|DuckTales: The Movie – Treasure of the Lost Lamp|1990|
+W|13|Ein dunkler oder psychologischer Animationsfilm|A dark or psychological animated film
+Perfect Blue|Perfect Blue|1997|
+M|4|Crime & Punishment|Crime & Punishment
+W|14|Ein Heist Movie|A heist movie
+Der Einzelgänger|Thief|1981|
+W|15|Ein Gerichtsdrama|A courtroom drama
+Puncture|Puncture|2011|
+W|16|Ein Serienkiller-Film|A serial killer film
+Manhunter – Roter Drache|Manhunter|1986|
+W|17|Ein Yakuza- oder Mafiafilm|A yakuza or mafia film
+Sleepers|Sleepers|1996|
+M|5|Die Welt durch ihre Augen|The world through her eyes
+W|18|Ein Film von Céline Sciamma|A film by Céline Sciamma
+Porträt einer jungen Frau in Flammen|Portrait of a Lady on Fire|2019|
+W|19|Ein Film mit Isabelle Huppert|A film with Isabelle Huppert
+Liebe|Amour|2012|
+W|20|Ein Film, geschrieben von Greta Gerwig|A film written by Greta Gerwig
+Frances Ha|Frances Ha|2012|
+W|21|Ein Dokumentarfilm von einer Regisseurin|A documentary directed by a woman
+Citizenfour|Citizenfour|2014|
+W|22|Ein Actionfilm mit weiblicher Hauptfigur|An action film with a female lead
+Kill Bill: The Whole Bloody Affair|Kill Bill: The Whole Bloody Affair|2004|
+M|6|Filmische Reisen|Journeys on film
+W|23|Ein Roadmovie|A road movie
+Badlands – Zerschossene Träume|Badlands|1973|
+W|24|Ein Film, der vollständig in einem Zug spielt|A film set entirely on a train
+Runaway Train|Runaway Train|1985|
+W|25|Ein Film über Migration oder Exil|A film about migration or exile
+Der Medicus|The Physician|2013|
+W|26|Ein Film, der auf einer Insel spielt|A film set on an island
+Herr der Fliegen|Lord of the Flies|1963|
+M|7|Americana|Americana
+W|27|Ein Western|A western
+Old Henry|Old Henry|2021|
+W|28|Ein Film über den American Dream|A film about the American Dream
+A Star Is Born|A Star Is Born|2018|
+W|29|Ein Film über die US-Bürgerrechtsbewegung|A film about the US civil rights movement
+Der Butler|The Butler|2013|
+W|30|Ein Film, der in einer US-Kleinstadt spielt|A film set in a small US town
+Manchmal kommen sie wieder|Sometimes They Come Back|1991|
+W|31|Ein Film, der die amerikanische Kultur kritisiert|A film that criticises American culture
+Der Gejagte|Affliction|1997|
+M|8|Jenseits der Realität|Beyond reality
+W|32|Ein Film von Terry Gilliam|A film by Terry Gilliam
+König der Fischer|The Fisher King|1991|
+W|33|Ein surrealistischer Film|A surrealist film
+Das Cabinet des Dr. Caligari|The Cabinet of Dr. Caligari|1920|
+W|34|Ein postapokalyptischer Film|A post-apocalyptic film
+The Road|The Road|2009|
+W|35|Ein Film mit Zeitschleifen oder veränderter Wahrnehmung|A film with time loops or altered perception
+Mulholland Drive – Straße der Finsternis|Mulholland Drive|2001|
+M|9|Docutember|Docutember
+W|36|Ein Naturdokumentarfilm|A nature documentary
+Unsere Erde – Der Film|Earth|2007|
+W|37|Eine Musikdokumentation|A music documentary
+Something from Nothing: The Art of Rap|Something from Nothing: The Art of Rap|2012|
+W|38|Eine True-Crime-Dokumentation|A true crime documentary
+Der Blender – The Imposter|The Imposter|2012|
+W|39|Eine politische Dokumentation|A political documentary
+Bowling for Columbine|Bowling for Columbine|2002|
+M|10|German Cinema Month|German Cinema Month
+W|40|Ein Film aus der Weimarer Zeit|A film from the Weimar era
+Metropolis|Metropolis|1927|
+W|41|Ein Film von Rainer Werner Fassbinder|A film by Rainer Werner Fassbinder
+Angst essen Seele auf|Ali: Fear Eats the Soul|1974|
+W|42|Zeitgenössische deutsche Regie|Contemporary German directors
+Das Licht|The Light|2025|
+W|43|Ein DEFA-Film|A DEFA film
+Abschiedsdisco|Abschiedsdisco|1990|
+W|44|Bedeutende deutsche Schauspieler|Notable German actors
+Der Himmel über Berlin|Wings of Desire|1987|
+M|11|Noirvember Redux|Noirvember Redux
+W|45|Ein klassischer Film Noir|A classic film noir
+Der dritte Mann|The Third Man|1949|
+W|46|Ein Neo-Noir|A neo-noir
+L.A. Confidential|L.A. Confidential|1997|
+W|47|Ein Film von Billy Wilder|A film by Billy Wilder
+Avanti, Avanti!|Avanti!|1972|
+W|48|Ein Film mit einer Femme fatale|A film with a femme fatale
+Out of Sight|Out of Sight|1998|
+M|12|Holidaze|Holidaze
+W|49|Ein Weihnachtsfilm|A Christmas film
+Das Wunder von Manhattan|Miracle on 34th Street|1994|
+W|50|Ein Winterfilm|A winter film
+Einer nach dem anderen|In Order of Disappearance|2014|
+W|51|Ein Silvesterfilm|A New Year's Eve film
+Strange Days|Strange Days|1995|
+W|52|Ein Film, der nostalgische Gefühle auslöst|A film that makes you nostalgic
+Blues Brothers|The Blues Brothers|1980|
