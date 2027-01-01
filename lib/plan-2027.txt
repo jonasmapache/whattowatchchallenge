@@ -24,10 +24,10 @@ Kiss the Cook|Chef|2014|Ein Sternekoch fängt mit einem Foodtruck neu an
 W|6|Ungewöhnliche Freundschaften|Unlikely friendships
 The Peanut Butter Falcon|The Peanut Butter Falcon|2019|Zwei Ausreißer auf dem Weg zur Wrestlingschule
 Paddington 2|Paddington 2|2017|Der höflichste Bär Londons landet im Gefängnis
-Ziemlich beste Freunde|The Intouchables|2011|Ein reicher Pariser und sein unpassender Pfleger
+Station Agent|The Station Agent|2003|Drei Einzelgänger finden sich an einem alten Bahnhof
 W|7|Schräge Familien|Odd families
 Wo die wilden Menschen jagen|Hunt for the Wilderpeople|2016|Pflegekind und Griesgram auf der Flucht im Busch
-Little Miss Sunshine|Little Miss Sunshine|2006|Im gelben Bus zum Kinder-Schönheitswettbewerb
+Die Abenteuer von Brigsby Bär|Brigsby Bear|2017|Ein Mann dreht das Finale der Serie, die nur er kennt
 Captain Fantastic|Captain Fantastic|2016|Ein Vater zieht sechs Kinder im Wald groß
 W|8|Das kleine Glück|Small joys
 Paterson|Paterson|2016|Ein Busfahrer schreibt Gedichte
@@ -43,7 +43,7 @@ W|10|Kein Ausweg|No way out
 Buried|Buried|2010|Ein Mann, ein Sarg, ein Handy
 Cube|Cube|1997|Fremde erwachen in einem tödlichen Würfel
 W|11|Nur Stimmen und Bildschirme|Only voices and screens
-The Guilty|The Guilty|2018|Ein Notruf, der alles verändert
+Die Weite der Nacht|The Vast of Night|2019|Ein rätselhaftes Signal im Radio der 50er
 Searching|Searching|2018|Ein Vater sucht seine Tochter am Computer
 No Turning Back|Locke|2013|Tom Hardy, ein Auto, viele Telefonate
 W|12|Ein Haus voller Geheimnisse|A house full of secrets
@@ -64,7 +64,7 @@ Chungking Express|Chungking Express|1994|Zwei Polizisten mit Liebeskummer in Hon
 Lola rennt|Run Lola Run|1998|20 Minuten für 100.000 Mark
 Die Truman Show|The Truman Show|1998|Ein Leben als Fernsehserie
 W|16|Die 2000er|The 2000s
-City of God|City of God|2002|Aufwachsen zwischen Gangs in Rio, hart
+Volver – Zurückkehren|Volver|2006|Die tote Mutter kehrt zurück
 Vergiss mein nicht!|Eternal Sunshine of the Spotless Mind|2004|Ein Paar lässt die Erinnerung aneinander löschen
 Memento|Memento|2000|Rätsel eines Mannes ohne Kurzzeitgedächtnis
 W|17|Die 2010er|The 2010s
@@ -87,23 +87,23 @@ Walk the Line|Walk the Line|2005|Johnny Cash und June Carter
 W|21|Besessen von Musik|Obsessed with music
 Sound of Metal|Sound of Metal|2019|Ein Schlagzeuger verliert sein Gehör
 Whiplash|Whiplash|2014|Schüler gegen Lehrer am Schlagzeug
-Tár|TÁR|2022|Aufstieg und Fall einer Dirigentin
+Searching for Sugar Man|Searching for Sugar Man|2012|Fans suchen einen verschollenen Sänger
 M|6|Buchverfilmungen|From page to screen
 W|22|Stephen King ohne Monster|Stephen King without monsters
 Misery|Misery|1990|Ein Autor und sein größter Fan
 Stand by Me|Stand by Me|1986|Vier Jungs, ein Sommer, eine Leiche
-Dolores|Dolores Claiborne|1995|Eine Haushälterin unter Mordverdacht
+Hearts in Atlantis|Hearts in Atlantis|2001|Ein Junge und sein geheimnisvoller Nachbar
 W|23|Weltliteratur|World literature
 David Copperfield|The Personal History of David Copperfield|2019|Dickens als schnelle, bunte Komödie
 Stolz und Vorurteil|Pride & Prejudice|2005|Elizabeth Bennet gegen Mr. Darcy
 Im Westen nichts Neues|All Quiet on the Western Front|2022|Ein junger Soldat im Ersten Weltkrieg, hart
 W|24|Thriller vom Papier|Thrillers from the page
 Der talentierte Mr. Ripley|The Talented Mr. Ripley|1999|Ein Hochstapler unter Italiens Sonne
-No Country for Old Men|No Country for Old Men|2007|Ein Geldkoffer und ein unheimlicher Killer
+Headhunters|Headhunters|2011|Ein Kunstdieb bestiehlt den Falschen
 Fight Club|Fight Club|1999|Die erste Regel kennt jeder
 W|25|Galt als unverfilmbar|Once called unfilmable
 Cloud Atlas|Cloud Atlas|2012|Sechs Geschichten über fünf Jahrhunderte
-Life of Pi|Life of Pi|2012|Ein Junge und ein Tiger im Rettungsboot
+A Cock and Bull Story|A Cock and Bull Story|2005|Komödie über den Dreh eines unverfilmbaren Romans
 Das Parfum|Perfume: The Story of a Murderer|2006|Ein Mörder auf der Suche nach dem perfekten Duft
 M|7|Sommerkino|Summer cinema
 W|26|Hitze in der Stadt|Heat in the city
@@ -128,28 +128,28 @@ Höhere Gewalt|Force Majeure|2014|Eine Lawine und ein sehr peinlicher Vater
 Triangle of Sadness|Triangle of Sadness|2022|Reiche auf einer Luxusjacht in Seenot
 M|8|Science-Fiction|Science fiction
 W|31|Weltraum|Space
-Moon|Moon|2009|Ein Mann allein auf dem Mond
+Europa Report|Europa Report|2013|Eine Crew sucht Leben auf einem Jupitermond
 Sunshine|Sunshine|2007|Eine Crew soll die Sonne neu zünden
 Interstellar|Interstellar|2014|Ein Vater sucht eine neue Erde
 W|32|Künstliche Intelligenz|Artificial intelligence
 Ex Machina|Ex Machina|2014|Ein Test, bei dem unklar ist, wer wen prüft
 Her|Her|2013|Ein Mann verliebt sich in sein Betriebssystem
-Ghost in the Shell|Ghost in the Shell|1995|Eine Cyborg-Polizistin jagt einen Hacker
+Ich bin dein Mensch|I'm Your Man|2021|Eine Forscherin testet einen Roboter als Partner
 W|33|Aliens|Aliens
-Attack the Block|Attack the Block|2011|Londoner Jugendgang gegen Außerirdische
+Contact|Contact|1997|Eine Astronomin empfängt ein Signal aus dem All
 Arrival|Arrival|2016|Eine Linguistin soll mit Aliens sprechen
 District 9|District 9|2009|Gestrandete Aliens leben im Slum von Johannesburg
 W|34|Die Gesellschaft von morgen|The society of tomorrow
 Children of Men|Children of Men|2006|Die Menschheit bekommt keine Kinder mehr
 Gattaca|Gattaca|1997|Die Gene entscheiden über den Lebenslauf
-Blade Runner|Blade Runner|1982|Ein Polizist jagt künstliche Menschen
+Brazil|Brazil|1985|Ein Beamter träumt sich aus der Bürokratie-Hölle
 M|9|Femtember|Femtember
 W|35|Thriller von Regisseurinnen|Thrillers directed by women
 Gefährliche Brandung|Point Break|1991|FBI-Agent unter surfenden Bankräubern
 A Beautiful Day|You Were Never Really Here|2017|Ein Söldner rettet entführte Mädchen, hart
 Promising Young Woman|Promising Young Woman|2020|Ein Rachefilm zum Thema sexuelle Gewalt
 W|36|Komödien von Regisseurinnen|Comedies directed by women
-Toni Erdmann|Toni Erdmann|2016|Ein Vater nervt seine Tochter mit falschen Zähnen
+Rye Lane|Rye Lane|2023|Zwei frisch Getrennte ziehen durch London
 Booksmart|Booksmart|2019|Zwei Streberinnen holen das Feiern nach
 Clueless|Clueless|1995|Jane Austens Emma in Beverly Hills
 W|37|Dramen von Regisseurinnen|Dramas directed by women
@@ -189,7 +189,7 @@ Gosford Park|Gosford Park|2001|Mord zwischen Herrschaft und Personal
 W|45|Chaotische Ermittler|Chaotic detectives
 The Nice Guys|The Nice Guys|2016|Zwei Pfuscher suchen ein Mädchen im L.A. der 70er
 The Guard – Ein Ire sieht schwarz|The Guard|2011|Dorfpolizist und FBI-Agent jagen Drogenschmuggler
-The Big Lebowski|The Big Lebowski|1998|Der Dude will nur seinen Teppich zurück
+See How They Run|See How They Run|2022|Mord hinter den Kulissen eines Agatha-Christie-Stücks
 W|46|Gauner und Hochstapler|Crooks and con artists
 Nine Queens|Nine Queens|2000|Zwei Betrüger, gefälschte Briefmarken, ein Tag
 Tricks|Matchstick Men|2003|Ein neurotischer Trickbetrüger lernt seine Tochter kennen
@@ -204,18 +204,18 @@ The Straight Story|The Straight Story|1999|Ein alter Mann fährt auf dem Rasenm�
 Spotlight|Spotlight|2015|Reporter decken Missbrauch in der Kirche auf
 Argo|Argo|2012|Ein erfundener Filmdreh soll Geiseln aus Teheran retten
 W|49|Rabenschwarzer Humor|Pitch-black humour
-Adams Äpfel|Adam's Apples|2005|Ein Neonazi landet bei einem unerschütterlich gutgläubigen Pfarrer
+The Death of Stalin|The Death of Stalin|2017|Der Machtkampf nach Stalins Tod als Farce
 Fargo|Fargo|1996|Eine schwangere Polizistin und eine verpfuschte Entführung
 The Menu|The Menu|2022|Ein Sternemenü mit tödlichen Zutaten
 W|50|Immer aufgeschobene Meisterwerke|Masterpieces we kept putting off
 Einer flog über das Kuckucksnest|One Flew Over the Cuckoo's Nest|1975|Ein Rebell in der Psychiatrie
-Casablanca|Casablanca|1942|Liebe oder Pflicht in Ricks Café
+Sein oder Nichtsein|To Be or Not to Be|1942|Eine Theatertruppe trickst die Nazis aus
 2001: Odyssee im Weltraum|2001: A Space Odyssey|1968|Vom Affen zum Bordcomputer HAL
 W|51|Weihnachten mal anders|Christmas with a twist
 The Holdovers|The Holdovers|2023|Drei Übriggebliebene feiern im leeren Internat
 Klaus|Klaus|2019|Ein fauler Postbote erfindet fast nebenbei Weihnachten
-Rare Exports|Rare Exports: A Christmas Tale|2010|In Finnland wird der echte Weihnachtsmann ausgegraben
+Tangerine L.A.|Tangerine|2015|Heiligabend auf den Straßen von Los Angeles
 W|52|Abschied und Neuanfang|Farewells and new beginnings
 Cinema Paradiso|Cinema Paradiso|1988|Eine Liebeserklärung ans Kino
 Big Fish|Big Fish|2003|Ein Sohn sucht die Wahrheit hinter Vaters Geschichten
-Soul|Soul|2020|Ein Jazzpianist zwischen Leben und Jenseits
+A Ghost Story|A Ghost Story|2017|Ein Geist bleibt in seinem alten Haus zurück
