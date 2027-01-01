@@ -82,7 +82,8 @@ footer{margin-top:6rem;padding:2rem 1.25rem;text-align:center;color:var(--dim);f
 .card>.poster{transition:transform .45s cubic-bezier(.2,.85,.25,1.15)}.card:hover>.poster{transform:translateY(-8px)}
 .card-t{display:grid;gap:.15rem;line-height:1.3}.card-t b{color:var(--acc)}.card[data-now] small{color:var(--ink);font-weight:600}
 main>section+section,.wrap+section,.wrap+.wrap{margin-top:clamp(3rem,6vw,5rem)}.hero+section{margin-top:0!important}
-.about{display:grid;justify-items:start;gap:1.3rem}.about p{font-size:1.5rem;line-height:1.35;max-width:38rem;text-wrap:balance}
+.pitch{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,42rem);justify-content:start;gap:.6rem clamp(1.5rem,4vw,3.5rem);align-items:center;padding-top:1.75rem}.pitch p{margin:0;text-wrap:pretty}
+.pitch .pitch-t{max-width:8rem;font:700 1.75rem/1.1 Bricolage,system-ui,sans-serif;font-stretch:78%;text-wrap:balance}.pitch+.hero{margin-top:0}
 
 /* Jahr */
 .head{padding-top:clamp(1.5rem,4vw,3.5rem);display:grid;gap:1.1rem;justify-items:start}
@@ -131,6 +132,7 @@ input[type=checkbox]{width:auto;accent-color:var(--acc)}.check{display:flex;alig
 @keyframes rise{from{opacity:.2;translate:0 2.5rem}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}@view-transition{navigation:none}}
 @media(max-width:50rem){
+  .home .backdrop{top:-30rem}.pitch{grid-template-columns:minmax(0,1fr);padding-top:1rem}.pitch .pitch-t{max-width:none;font-size:1.5rem}
   .top nav{order:3;width:100%}.top{gap:.7rem 1rem;padding-block:.9rem}.top{column-gap:.6rem}.me{gap:.7rem;font-size:.95rem}.me .lang{display:none}footer .lang{display:inline-block;margin-bottom:1rem}.logo{font-size:1.15rem}.me .btn.small{padding:.5rem .75rem;font-size:.9rem}
   .hero-in,.undecided.hero-in,.film .hero-in,.two,.month .wrap{grid-template-columns:minmax(0,1fr)}
   .home .hero-in:not(.undecided) .hero-poster{order:-1}.home .hero-poster,.film .hero-poster{width:min(62vw,15rem);justify-self:start}
