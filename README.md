@@ -14,6 +14,8 @@ Lokale Daten landen im Ordner `data` neben dem Projektordner.
 
 Plesk startet `_passenger.cjs`. Konten, Stimmen, TMDB-Schlüssel, Poster und Sicherungen liegen in `wtw-data` neben dem Projektordner, also außerhalb dieses Repositorys.
 
+Der Ordner `httpdocs` muss bestehen bleiben, denn Netcup gibt ihn als Dokumentstamm fest vor. Er bleibt leer, eine `index.html` darin würde die Website verdecken.
+
 Ohne eingetragenes Impressum ist die Seite im Netz nur nach Anmeldung sichtbar.
 
 Was auf `main` landet, geht online, sobald Plesk den Stand holt.

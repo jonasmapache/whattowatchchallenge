@@ -9,7 +9,8 @@ einladungscode.txt
 .env*
 
 # Vom Webhosting angelegt
-/httpdocs/
+/httpdocs/*
+!/httpdocs/.gitkeep
 /tmp/
 /logs/
 node_modules/
