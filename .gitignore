@@ -11,6 +11,7 @@ einladungscode.txt
 # Vom Webhosting angelegt
 /httpdocs/*
 !/httpdocs/.gitkeep
+!/httpdocs/.htaccess
 /tmp/
 /logs/
 node_modules/
